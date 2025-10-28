@@ -1,0 +1,15 @@
+{
+  "name": "listapag-assist-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot to track payments and purchases (MongoDB)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "mongoose": "^7.0.0",
+    "node-telegram-bot-api": "^0.61.0",
+    "json2csv": "^5.0.7"
+  }
+}
